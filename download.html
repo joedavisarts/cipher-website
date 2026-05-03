@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Download — Cipher</title>
+  <meta name="description" content="Download Cipher for Mac. Free during private beta."/>
+  <meta name="robots" content="noindex, nofollow"/>
+  <link rel="icon" href="images/icon.png" type="image/png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/animations.css"/>
+  <style>
+    .download-icon-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 32px;
+    }
+    .download-icon-wrap img {
+      width: 80px;
+      height: 80px;
+      object-fit: contain;
+      filter: drop-shadow(0 0 24px rgba(218,179,34,0.3));
+    }
+    .form-success {
+      text-align: center;
+      padding: 32px;
+    }
+    .form-success-icon {
+      font-size: 2.5rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .form-success p { color: var(--text-muted); }
+  </style>
+</head>
+<body>
+
+<!-- ── Navigation ─────────────────────────────────────────── -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand" aria-label="Cipher home">
+      <img src="images/icon.png" alt="Cipher icon" width="28" height="28"/>
+      <span class="logotype">Cipher</span>
+    </a>
+    <ul class="nav-links" id="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="try-it-out.html">Try It Out</a></li>
+      <li><a href="download.html">Download</a></li>
+      <li><a href="beta.html">Beta</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="download.html" class="nav-cta">Download</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ── Page hero ──────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="download-icon-wrap fade-in">
+    <img src="images/icon.png" alt="Cipher app icon"/>
+  </div>
+  <h1 class="fade-in">Cipher</h1>
+  <p class="fade-in">Private Beta &middot; Version 0.1.x &middot; May 2026</p>
+</div>
+
+<!-- ── Download form ──────────────────────────────────────── -->
+<section class="section" style="padding-top:48px;" aria-label="Download">
+  <div class="container-xs">
+
+    <!-- Hidden download link (triggered after form submit) -->
+    <a id="download-link" href="https://github.com/joedavisarts/cipher/releases/download/v0.1.2/Cipher-0.1.2-arm64.dmg" style="display:none;" aria-hidden="true">download</a>
+
+    <form
+      id="download-form"
+      action="https://formspree.io/f/xpqbqllk"
+      method="POST"
+      class="download-form-wrap fade-in"
+      novalidate
+    >
+      <div class="form-group">
+        <label for="dl-name">Name <span style="color:var(--accent)">*</span></label>
+        <input type="text" id="dl-name" name="name" placeholder="Your name" required autocomplete="name"/>
+      </div>
+      <div class="form-group">
+        <label for="dl-email">Email <span style="color:var(--accent)">*</span></label>
+        <input type="email" id="dl-email" name="email" placeholder="your@email.com" required autocomplete="email"/>
+      </div>
+      <div class="form-group">
+        <label for="dl-instrument">Instrument / Role <span class="text-muted" style="font-weight:400;">(optional)</span></label>
+        <input type="text" id="dl-instrument" name="instrument" placeholder="e.g. Keys, MD, Guitar, Singer…" autocomplete="off"/>
+      </div>
+      <input type="hidden" name="_subject" value="Cipher Beta Download Request"/>
+      <button type="submit" class="btn btn-gold btn-gold-pulse" style="width:100%;justify-content:center;">
+        Download Cipher for Mac
+      </button>
+    </form>
+
+    <!-- Thank you message (shown after submit) -->
+    <div id="thank-you-msg" class="thank-you-msg" style="display:none;" role="status">
+      <div class="form-success-icon">✓</div>
+      <h3>You're in.</h3>
+      <p>Your download is starting now. If it doesn't begin automatically, <a href="https://github.com/joedavisarts/cipher/releases/download/v0.1.2/Cipher-0.1.2-arm64.dmg" style="color:var(--accent);">click here</a>.</p>
+      <br/>
+      <p>Welcome to the Cipher private beta. You'll be shouted out at launch.</p>
+    </div>
+
+    <p class="form-note mt-24 fade-in">
+      Your information is only used to acknowledge you at launch. No newsletters, no spam — just your name in the credits when Cipher goes public.
+    </p>
+    <p class="form-note mt-16 fade-in" style="font-style:italic;">
+      Please don't redistribute this link publicly.
+    </p>
+
+    <hr class="divider fade-in"/>
+
+    <!-- What's in this version -->
+    <p class="section-label fade-in">What's in this version</p>
+    <ul class="feature-list fade-in">
+      <li>Full chart writing system with number notation</li>
+      <li>Real-time chord translation in any key</li>
+      <li>Quick Input — chart a full song in minutes</li>
+      <li>Gig management and setlist builder</li>
+      <li>PDF export (performance and regular)</li>
+      <li>Built-in metronome with beat indicator</li>
+      <li>Live LAN sync — conductor/follower mode</li>
+      <li>Fully offline — no internet required</li>
+    </ul>
+
+    <hr class="divider fade-in"/>
+
+    <!-- Coming at public launch -->
+    <p class="section-label fade-in">Coming at public launch</p>
+    <ul class="coming-list fade-in">
+      <li>iPhone and iPad</li>
+      <li>Cloud sync across devices</li>
+      <li>Real-time collaboration</li>
+      <li>Web app</li>
+      <li>Pricing tiers</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- ── Footer ─────────────────────────────────────────────── -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="brand-row">
+        <img src="images/icon.png" alt="Cipher icon" width="20" height="20"/>
+        <span class="logotype" style="font-size:0.9rem;">Cipher</span>
+      </div>
+      <p>For musicians, by musicians.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="try-it-out.html">Try It Out</a>
+      <a href="download.html">Download</a>
+      <a href="beta.html">Beta</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://instagram.com/cipherchartsapp" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://twitter.com/cipherchartsapp" target="_blank" rel="noopener">Twitter</a>
+      <a href="https://tiktok.com/@cipherchartsapp" target="_blank" rel="noopener">TikTok</a>
+      <a href="mailto:contact@cipher-charts.com">contact@cipher-charts.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    Cipher is currently in private beta and not publicly available. &copy; 2026 Joe Davis Arts &amp; Media. All rights reserved.
+  </div>
+</footer>
+
+<script src="js/animations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

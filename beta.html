@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Beta Feedback — Cipher</title>
+  <meta name="description" content="Report bugs, suggest features, and share feedback on Cipher. Every submission gets read."/>
+  <meta name="robots" content="noindex, nofollow"/>
+  <link rel="icon" href="images/icon.png" type="image/png"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/animations.css"/>
+  <style>
+    .form-success {
+      text-align: center;
+      padding: 32px 24px;
+    }
+    .form-success-icon {
+      font-size: 2rem;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .form-success p { color: var(--text-muted); font-size:0.9rem; }
+  </style>
+</head>
+<body>
+
+<!-- ── Navigation ─────────────────────────────────────────── -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand" aria-label="Cipher home">
+      <img src="images/icon.png" alt="Cipher icon" width="28" height="28"/>
+      <span class="logotype">Cipher</span>
+    </a>
+    <ul class="nav-links" id="nav-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="try-it-out.html">Try It Out</a></li>
+      <li><a href="download.html">Download</a></li>
+      <li><a href="beta.html">Beta</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="download.html" class="nav-cta">Download</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ── Page hero ──────────────────────────────────────────── -->
+<div class="page-hero">
+  <h1 class="fade-in">You're part of how<br/>this gets built.</h1>
+  <p class="fade-in" style="max-width:620px;">
+    Cipher is being built by one person. Things get missed. If you spot a bug, have an idea, or want to suggest something — this is where to put it. Every single submission gets read.
+  </p>
+</div>
+
+<!-- ── Beta feedback forms ────────────────────────────────── -->
+<section class="section" style="padding-top:48px;" aria-label="Feedback forms">
+  <div class="beta-forms-grid">
+
+    <!-- Bug report -->
+    <div class="form-card fade-in stagger-1">
+      <h3>Report a Bug</h3>
+      <p class="form-card-sub">Something broken? Tell me exactly what happened.</p>
+      <form
+        class="beta-feedback-form"
+        action="https://formspree.io/f/xvzlzqqy"
+        method="POST"
+        novalidate
+      >
+        <input type="hidden" name="_subject" value="Cipher Bug Report"/>
+        <div class="form-group">
+          <label for="bug-doing">What were you doing?</label>
+          <textarea id="bug-doing" name="what_doing" rows="3" placeholder="Describe what you were doing when the bug occurred…"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="bug-expected">What did you expect?</label>
+          <textarea id="bug-expected" name="expected" rows="2" placeholder="What should have happened?"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="bug-happened">What happened?</label>
+          <textarea id="bug-happened" name="what_happened" rows="2" placeholder="What actually happened instead?"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="bug-contact">Name / Email <span class="text-muted" style="font-weight:400;">(optional)</span></label>
+          <input type="text" id="bug-contact" name="contact" placeholder="So I can follow up if needed"/>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;">Report Bug</button>
+      </form>
+    </div>
+
+    <!-- Feature suggestion -->
+    <div class="form-card fade-in stagger-2">
+      <h3>Suggest a Feature</h3>
+      <p class="form-card-sub">Something missing? I want to know.</p>
+      <form
+        class="beta-feedback-form"
+        action="https://formspree.io/f/xwvyvqqj"
+        method="POST"
+        novalidate
+      >
+        <input type="hidden" name="_subject" value="Cipher Feature Request"/>
+        <div class="form-group">
+          <label for="feat-what">What would you like Cipher to do?</label>
+          <textarea id="feat-what" name="feature_idea" rows="4" placeholder="Describe the feature…"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="feat-use">How would you use it?</label>
+          <textarea id="feat-use" name="use_case" rows="3" placeholder="What would this enable for you?"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="feat-contact">Name / Email <span class="text-muted" style="font-weight:400;">(optional)</span></label>
+          <input type="text" id="feat-contact" name="contact" placeholder="So I can follow up if needed"/>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;">Suggest Feature</button>
+      </form>
+    </div>
+
+    <!-- General feedback -->
+    <div class="form-card fade-in stagger-3">
+      <h3>General Feedback</h3>
+      <p class="form-card-sub">Thoughts, impressions, things you love, things you hate.</p>
+      <form
+        class="beta-feedback-form"
+        action="https://formspree.io/f/xrejellw"
+        method="POST"
+        novalidate
+      >
+        <input type="hidden" name="_subject" value="Cipher General Feedback"/>
+        <div class="form-group">
+          <label for="gen-feedback">Your feedback</label>
+          <textarea id="gen-feedback" name="feedback" rows="8" placeholder="Anything on your mind…" style="min-height:180px;"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="gen-contact">Name / Email <span class="text-muted" style="font-weight:400;">(optional)</span></label>
+          <input type="text" id="gen-contact" name="contact" placeholder="Optional — but appreciated"/>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center;">Send Feedback</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Closing note -->
+  <div class="container-sm text-center fade-in">
+    <div class="beta-card" style="display:block;max-width:640px;margin:0 auto;">
+      This app exists because musicians needed it. You're helping make sure it's actually worth using. That means something — and it'll be acknowledged. Everyone who contributes during this beta gets a <strong style="color:var(--text);">public shoutout at launch</strong>.
+    </div>
+    <p class="text-muted mt-24" style="font-size:0.875rem;">
+      You can also reach Joe directly at <a href="mailto:contact@cipher-charts.com" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">contact@cipher-charts.com</a>
+    </p>
+  </div>
+</section>
+
+<!-- ── Footer ─────────────────────────────────────────────── -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="brand-row">
+        <img src="images/icon.png" alt="Cipher icon" width="20" height="20"/>
+        <span class="logotype" style="font-size:0.9rem;">Cipher</span>
+      </div>
+      <p>For musicians, by musicians.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="try-it-out.html">Try It Out</a>
+      <a href="download.html">Download</a>
+      <a href="beta.html">Beta</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://instagram.com/cipherchartsapp" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://twitter.com/cipherchartsapp" target="_blank" rel="noopener">Twitter</a>
+      <a href="https://tiktok.com/@cipherchartsapp" target="_blank" rel="noopener">TikTok</a>
+      <a href="mailto:contact@cipher-charts.com">contact@cipher-charts.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    Cipher is currently in private beta and not publicly available. &copy; 2026 Joe Davis Arts &amp; Media. All rights reserved.
+  </div>
+</footer>
+
+<script src="js/animations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
